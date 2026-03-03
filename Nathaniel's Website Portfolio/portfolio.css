@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  background: #111;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: bolder;
+}
+
+
+.reveal-text {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: bolder;
+  color: white;
+  margin-bottom: 15rem;
+  font-size: 3em;
+  display: block;  
+  text-align: center;
+}
+.title {
+  display: block;
+  font-size: 5vw;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #FFF;
+  margin-bottom: 10%;
+}
+
+.topnav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  color: white;
+  z-index: 1000;
+  background: linear-gradient(to right, #222, #333);
+  overflow: hidden;
+  display: flex;
+}
+
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.topnav a.portfolio {
+  color: #222;
+  background-color: white;
+  font-size: 18px;
+  padding: 14px 3%;
+}
+
+.topnav a.projects {
+  padding: 16px 3% 10px 3%;
+}
+
+.topnav a.resume {
+  padding: 16px 3% 10px 3%;
+}
+
+.center-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10%;
+}
+
+.graphics-overlay {
+    position: fixed;  
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;  
+    pointer-events: none; 
+    display: block;
+}
